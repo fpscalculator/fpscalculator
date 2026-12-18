@@ -1,16 +1,19 @@
-## Hi there 👋
+# FPS Calculator
 
-<!--
-**fpscalculator/fpscalculator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free PC FPS, bottleneck and PSU calculators. Estimate FPS and 1% lows for any CPU and GPU in 30 games.
 
-Here are some ideas to get you started:
+Website: https://fpscalculator.io/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+
+FPS Calculator: https://fpscalculator.io/
+
+Bottleneck Calculator: https://fpscalculator.io/bottleneck-calculator
+
+PSU Calculator: https://fpscalculator.io/psu-calculator
+
+PC Build Planner: https://fpscalculator.io/pc-build-tools
+
+## Guide
+
+What is a CPU bottleneck, and when does it actually matter? This guide shows how to tell a CPU bottleneck from a GPU one with a quick resolution test, and what to fix first. https://fpscalculator.io/blog/what-is-a-cpu-bottleneck
